@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/fuel"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/fuel"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FuelMate"
+        tools:targetApi="31">
+
+        <activity
+            android:name="com.razorpay.CheckoutActivity"
+            android:exported="true">
+            <!-- Add any intent filters if needed -->
+        </activity>
+
+        <receiver
+            android:name="com.razorpay.RzpTokenReceiver"
+            android:exported="true"
+            android:permission="TODO">
+            <!-- Add any intent filters if needed -->
+        </receiver>
+
+        <activity
+            android:name=".view.view.activities.OrderSuccessfull"
+            android:exported="true" >
+
+
+
+        </activity>
+
+        <activity
+            android:name=".view.view.activities.FuelBuying"
+            android:exported="false" />
+        <activity
+            android:name=".view.view.activities.CartActivity"
+            android:theme="@style/Base.Theme.FuelMate"
+            android:exported="false" />
+        <activity
+            android:name=".view.view.activities.order_fuel"
+            android:exported="false" />
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyAPtgo-G16vsWvpL18mE9uaLPzYxWBmzI0" />
+
+        <activity
+            android:name=".view.view.activities.reset_Email_sent"
+            android:exported="false" />
+        <activity
+            android:name=".view.view.activities.ForgotPassword"
+            android:exported="false" />
+        <activity
+            android:name=".view.view.activities.MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.view.activities.Signup"
+            android:exported="false" />
+        <activity
+            android:name=".view.view.activities.MainLogin"
+            android:exported="false" />
+        <activity
+            android:name=".view.view.activities.Login"
+            android:exported="false" />
+        <activity
+            android:name=".view.view.activities.Page_4"
+            android:exported="false" />
+        <activity
+            android:name=".view.view.activities.Page_3"
+            android:exported="false" />
+        <activity
+            android:name=".view.view.activities.Page_2"
+            android:exported="false" />
+        <activity
+            android:name=".view.view.activities.GetStarted_1"
+            android:exported="false" />
+
+        <activity
+            android:name=".view.view.activities.SplashScreen"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>

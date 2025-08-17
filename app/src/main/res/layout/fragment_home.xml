@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".view.view.fragments.HomeFragment">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:orientation="vertical">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardview"
+                    android:layout_width="match_parent"
+                    android:layout_height="160dp"
+                    android:elevation="10dp"
+                    app:cardCornerRadius="15dp">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="#161614"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:layout_alignParentEnd="true"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginEnd="-10dp"
+                            android:layout_marginBottom="-10dp"
+                            android:src="@drawable/circle"
+                            app:tint="@color/orange" />
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="15dp"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginEnd="10dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/belleza"
+                                android:text="Get Your First fuel Delievery"
+                                android:textColor="@color/white"
+                                android:textSize="23dp"
+                                android:textStyle="bold"></TextView>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="7dp"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/belleza"
+                                    android:text="with"
+                                    android:textColor="@color/white"
+                                    android:textSize="23dp"
+                                    android:textStyle="bold"></TextView>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="10dp"
+                                    android:fontFamily="@font/belleza"
+                                    android:text="zero delievery charges"
+                                    android:textColor="@color/orange"
+                                    android:textSize="23dp"
+                                    android:textStyle="bold"></TextView>
+
+                            </LinearLayout>
+
+                            <androidx.appcompat.widget.AppCompatButton
+                                android:id="@+id/headerOrderNowBtn"
+                                android:layout_width="120dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:layout_marginBottom="10dp"
+                                android:background="@drawable/order_btn_bg"
+                                android:padding="10dp"
+                                android:text="Order Now"
+                                android:textAllCaps="false"
+                                android:textColor="#D7000000"
+                                android:textSize="16dp" />
+
+
+                        </LinearLayout>
+
+
+                    </RelativeLayout>
+
+
+                </androidx.cardview.widget.CardView>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/cardview"
+                    android:layout_marginTop="25dp"
+                    android:orientation="vertical">
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/fuelCardview"
+                        android:layout_width="match_parent"
+                        android:layout_height="220dp"
+                        android:elevation="5dp"
+                        app:cardCornerRadius="15dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@color/cardViewBack"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="10dp"
+                                android:fontFamily="@font/belleza"
+                                android:text="Choose Your Fuel Type"
+                                android:textColor="@color/black_primary"
+                                android:textSize="23dp"
+                                android:textStyle="bold" />
+
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="25dp"
+                                android:gravity="center"
+                                android:orientation="horizontal">
+
+                                <androidx.cardview.widget.CardView
+                                    android:layout_width="100dp"
+                                    android:layout_height="120dp"
+                                    android:layout_marginEnd="10dp"
+                                    android:elevation="5dp"
+                                    app:cardCornerRadius="10dp">
+
+                                    <LinearLayout
+                                        android:id="@+id/petrolLinear"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:orientation="vertical">
+
+                                        <TextView
+                                            android:layout_width="match_parent"
+                                            android:layout_height="40dp"
+                                            android:background="@drawable/textview_bg"
+                                            android:fontFamily="@font/belleza"
+                                            android:gravity="center"
+                                            android:text="Petrol"
+                                            android:textColor="@color/black_primary"
+                                            android:textSize="23dp"></TextView>
+
+                                        <androidx.cardview.widget.CardView
+                                            android:layout_width="match_parent"
+                                            android:layout_height="match_parent"
+                                            android:layout_marginTop="-7dp"
+                                            android:elevation="5dp"
+                                            app:cardCornerRadius="15dp">
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:background="@color/black_primary"
+                                                android:orientation="vertical">
+
+                                                <ImageView
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="match_parent"
+                                                    android:padding="22dp"
+                                                    android:src="@drawable/petrols"
+                                                    app:tint="#FB8C00" />
+
+                                            </LinearLayout>
+                                        </androidx.cardview.widget.CardView>
+
+                                    </LinearLayout>
+
+
+                                </androidx.cardview.widget.CardView>
+
+                                <androidx.cardview.widget.CardView
+                                    android:layout_width="100dp"
+                                    android:layout_height="120dp"
+                                    android:layout_marginStart="7dp"
+                                    android:layout_marginEnd="10dp"
+                                    android:elevation="5dp"
+                                    app:cardCornerRadius="10dp">
+
+                                    <LinearLayout
+                                        android:id="@+id/dieselLinear"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:orientation="vertical">
+
+                                        <TextView
+                                            android:layout_width="match_parent"
+                                            android:layout_height="40dp"
+                                            android:background="@drawable/textview_bg"
+                                            android:fontFamily="@font/belleza"
+                                            android:gravity="center"
+                                            android:text="Diesel"
+                                            android:textColor="@color/black_primary"
+                                            android:textSize="23dp"></TextView>
+
+                                        <androidx.cardview.widget.CardView
+                                            android:layout_width="match_parent"
+                                            android:layout_height="match_parent"
+                                            android:layout_marginTop="-7dp"
+                                            android:elevation="5dp"
+                                            app:cardCornerRadius="15dp">
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:background="@color/black_primary"
+                                                android:orientation="vertical">
+
+                                                <ImageView
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="match_parent"
+                                                    android:padding="22dp"
+                                                    android:src="@drawable/diasel"
+                                                    app:tint="#FB8C00" />
+
+                                            </LinearLayout>
+                                        </androidx.cardview.widget.CardView>
+
+
+                                    </LinearLayout>
+
+
+                                </androidx.cardview.widget.CardView>
+
+                                <androidx.cardview.widget.CardView
+                                    android:layout_width="100dp"
+                                    android:layout_height="120dp"
+                                    android:layout_marginStart="10dp"
+                                    android:elevation="5dp"
+                                    app:cardCornerRadius="10dp">
+
+                                    <LinearLayout
+                                        android:id="@+id/gasLinear"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:orientation="vertical">
+
+                                        <TextView
+                                            android:layout_width="match_parent"
+                                            android:layout_height="40dp"
+                                            android:background="@drawable/textview_bg"
+                                            android:fontFamily="@font/belleza"
+                                            android:gravity="center"
+                                            android:text="Gas"
+                                            android:textColor="@color/black_primary"
+                                            android:textSize="23dp"></TextView>
+
+                                        <androidx.cardview.widget.CardView
+                                            android:layout_width="match_parent"
+                                            android:layout_height="match_parent"
+                                            android:layout_marginTop="-7dp"
+                                            android:elevation="5dp"
+                                            app:cardCornerRadius="15dp">
+
+                                            <LinearLayout
+                                                android:layout_width="match_parent"
+                                                android:layout_height="match_parent"
+                                                android:background="@color/black_primary"
+                                                android:orientation="vertical">
+
+                                                <ImageView
+                                                    android:layout_width="match_parent"
+                                                    android:layout_height="match_parent"
+                                                    android:padding="22dp"
+                                                    android:src="@drawable/gas"
+                                                    app:tint="#FB8C00" />
+
+                                            </LinearLayout>
+                                        </androidx.cardview.widget.CardView>
+                                    </LinearLayout>
+                                </androidx.cardview.widget.CardView>
+
+
+                            </LinearLayout>
+                        </LinearLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                </LinearLayout>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="20dp"
+                    android:elevation="5dp"
+                    app:cardCornerRadius="15dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@color/cardViewBack"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginTop="10dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+
+                                android:fontFamily="@font/belleza"
+                                android:text="Near By Pump"
+                                android:textColor="@color/black_primary"
+                                android:textSize="23dp"
+                                android:textStyle="bold" />
+
+                            <androidx.recyclerview.widget.RecyclerView
+                                android:id="@+id/nearByPumpRecyclerview"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_marginTop="10dp"
+                                android:layout_marginBottom="10dp" />
+
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+        </ScrollView>
+    </RelativeLayout>
+</layout>

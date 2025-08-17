@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".view.view.activities.GetStarted_1">
+
+    <ImageView
+        android:id="@+id/mainImg"
+        android:layout_width="wrap_content"
+        android:layout_height="400dp"
+        android:src="@drawable/nerd"
+        ></ImageView>
+
+    <TextView
+        android:id="@+id/skip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SKIP"
+        android:layout_alignParentEnd="true"
+        android:textSize="18dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="10dp"
+        ></TextView>
+
+    <TextView
+        android:id="@+id/wlcm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/mainImg"
+        android:layout_marginStart="15dp"
+        android:fontFamily="@font/belleza"
+          android:textStyle="bold"
+        android:text="Welcome \nto the FuelMate"
+        android:textSize="40dp"></TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Say goodbye to gas station hassles and embrace a new era of convenience and time-saving. Start your journey with FuelMate today.
+Get fueled up effortlessly with FuelMate – your trusted on-demand fuel delivery companion. "
+        android:layout_below="@+id/wlcm"
+        android:textSize="18dp"
+        android:fontFamily="@font/belleza"
+        android:layout_marginStart="15dp"
+        ></TextView>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/NextBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:background="@color/black"
+        android:layout_marginEnd="22dp"
+        android:layout_marginBottom="14dp"
+        android:clickable="true"
+        app:srcCompat="@drawable/baseline_arrow_forward_ios_24" />
+
+    <TextView
+        android:id="@+id/fuelName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="21dp"
+        android:layout_marginBottom="18dp"
+        android:fontFamily="@font/belleza"
+        android:text="@string/terms"
+        android:textColor="#B19312"
+        android:textSize="22dp"
+        android:textStyle="italic" />
+
+
+</RelativeLayout>

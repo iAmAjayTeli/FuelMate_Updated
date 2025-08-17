@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/home_nav"
+        android:title="Home"
+        android:icon="@drawable/baseline_home_24"
+        ></item>
+
+    <item android:id="@+id/Location_nav"
+        android:title="Location"
+        android:icon="@drawable/baseline_location_on_24"
+        ></item>
+
+    <item android:id="@+id/orders_nav"
+        android:title="Orders"
+        android:icon="@drawable/orders_24"
+        ></item>
+
+    <item android:id="@+id/Profile_nav"
+        android:title="Profile"
+        android:icon="@drawable/baseline_person_24"
+        ></item>
+
+</menu>

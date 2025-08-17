@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:gravity="top"
+    android:padding="16dp"
+    android:background="#BEF4511E"
+    android:theme="@style/ThemeOverlay.AppCompat.Dark"
+    android:layout_height="176dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal"
+        >
+
+        <ImageView
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_gravity="center"
+            android:scaleType="fitCenter"
+            android:src="@drawable/fuel"></ImageView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FuelMate"
+            android:layout_marginStart="8dp"
+            android:textSize="25dp"
+            android:fontFamily="@font/belleza"
+            android:layout_gravity="center"
+            android:textColor="#BA000000"
+            ></TextView>
+
+    </LinearLayout>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="A fuel delievery app"
+        android:textColor="@color/white"
+        android:layout_gravity="center"
+        android:textSize="30dp"
+        android:fontFamily="@font/belleza"
+        android:layout_marginTop="5dp"
+        ></TextView>
+
+
+
+
+
+</LinearLayout>

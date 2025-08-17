@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+   android:gravity="center"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    tools:context=".view.view.activities.reset_Email_sent">
+
+<!--    <ImageView-->
+<!--        android:id="@+id/back"-->
+<!--        android:layout_width="30dp"-->
+<!--        android:layout_height="30dp"-->
+<!--        android:src="@drawable/baseline_keyboard_backspace_24"-->
+<!--        android:layout_marginTop="20dp"-->
+<!--       android:layout_gravity="start"-->
+<!--        -->
+<!--        ></ImageView>-->
+
+
+
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/animationView"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            app:lottie_rawRes="@raw/check"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Email is sent successfully!"
+             android:textSize="30dp"
+            android:fontFamily="@font/belleza"
+            ></TextView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Check your inbox"
+            android:textSize="25dp"
+            android:fontFamily="@font/belleza"
+            ></TextView>
+
+
+
+
+
+
+
+</LinearLayout>

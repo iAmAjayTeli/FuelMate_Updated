@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout>
+
+
+    <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <RelativeLayout
+
+            android:id="@+id/main"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:context=".view.view.activities.order_fuel">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/header"
+                android:layout_width="match_parent"
+                android:layout_height="250dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="250dp"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/delivery"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"></ImageView>
+
+                <ImageView
+                    android:id="@+id/back"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="18dp"
+                    android:src="@drawable/baseline_arrow_back_ios_24"
+                    app:layout_constraintStart_toStartOf="@id/header"
+                    app:layout_constraintTop_toTopOf="@id/header"
+                    app:tint="@color/orange" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@+id/header"
+                android:layout_marginTop="-30dp"
+                android:background="@drawable/linear_back"
+                android:elevation="5dp"
+                app:layout_constraintEnd_toEndOf="@id/header"
+                app:layout_constraintStart_toStartOf="@id/header"
+                app:layout_constraintTop_toBottomOf="@id/header">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="20sp"
+                    android:layout_marginTop="50dp"
+                    android:layout_marginEnd="20dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/typeOfFuel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/belleza"
+                        android:text="Select Type of Fuel"
+                        android:textColor="@color/black_primary"
+                        android:textSize="22sp"
+                        android:textStyle="bold" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp">
+
+                        <androidx.cardview.widget.CardView
+                            android:id="@+id/petrolCardview"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+                            android:elevation="5dp"
+                            app:cardCornerRadius="10dp">
+
+                            <androidx.appcompat.widget.AppCompatButton
+                                android:id="@+id/petrolBtn"
+                                android:layout_width="100dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="center"
+                                android:background="@color/quantum_yellow"
+                                android:fontFamily="@font/belleza"
+                                android:text="Petrol"
+                                android:textAllCaps="false"
+                                android:textSize="17sp"
+                                android:textStyle="bold" />
+
+                        </androidx.cardview.widget.CardView>
+
+                        <androidx.cardview.widget.CardView
+                            android:id="@+id/diselCardView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerHorizontal="true"
+                            android:layout_gravity="end"
+                            android:elevation="5dp"
+                            app:cardCornerRadius="5dp">
+
+                            <androidx.appcompat.widget.AppCompatButton
+                                android:id="@+id/disel"
+                                android:layout_width="100dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="end"
+                                android:background="@color/black_primary"
+                                android:fontFamily="@font/belleza"
+                                android:text="Diseal"
+                                android:textAllCaps="false"
+                                android:textColor="@color/white"
+                                android:textSize="17sp"
+                                android:textStyle="bold" />
+
+                        </androidx.cardview.widget.CardView>
+
+                        <androidx.cardview.widget.CardView
+                            android:id="@+id/gasCardView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_gravity="end"
+                            android:elevation="5dp"
+                            app:cardCornerRadius="5dp">
+
+                            <androidx.appcompat.widget.AppCompatButton
+                                android:id="@+id/gas"
+                                android:layout_width="100dp"
+                                android:layout_height="40dp"
+                                android:layout_gravity="end"
+                                android:background="@color/blue"
+                                android:fontFamily="@font/belleza"
+                                android:text="Gas"
+                                android:textAllCaps="false"
+                                android:textColor="@color/white"
+                                android:textSize="17sp"
+                                android:textStyle="bold" />
+
+                        </androidx.cardview.widget.CardView>
+
+
+                    </RelativeLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="20sp"
+                        android:gravity="center"
+                        android:orientation="vertical">
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            app:boxStrokeColor="#C0CA33"
+                            app:hintTextAppearance="@style/TextAppearance.App.TextInputLayout"
+                            app:hintTextColor="@color/black">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/personName"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:hint="Enter Your Name"
+                                android:inputType="text"
+                                android:textColor="@color/black" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            app:boxStrokeColor="#C0CA33"
+                            app:hintTextAppearance="@style/TextAppearance.App.TextInputLayout"
+                            app:hintTextColor="@color/black">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/userAddress"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:drawableEnd="@drawable/baseline_location_on_24"
+                                android:hint="Enter Address"
+                                android:inputType="textEmailAddress"
+                                android:textColor="@color/black" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <TextView
+                            android:id="@+id/currentLocationFinder"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="end | center_vertical"
+                            android:text="Find my Current Location"
+                            android:textAlignment="gravity"
+                            android:textColor="@color/blue"
+                            app:drawableEndCompat="@android:drawable/ic_menu_search"
+                            app:drawableTint="@color/black_primary" />
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            app:boxStrokeColor="#C0CA33"
+                            app:hintTextAppearance="@style/TextAppearance.App.TextInputLayout"
+                            app:hintTextColor="@color/black">
+
+                            <Spinner
+                                android:id="@+id/vehicleSpinner"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_centerVertical="true"
+                                android:layout_marginTop="10dp"
+                                android:background="@drawable/edit_back"
+                                android:entries="@array/options"
+                                android:padding="16dp" />
+
+                            <ImageView
+                                android:id="@+id/dropdown_icon"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_alignParentEnd="true"
+                                android:layout_centerVertical="true"
+                                android:layout_gravity="end"
+                                android:layout_marginTop="-33dp"
+                                android:layout_marginEnd="15dp"
+                                android:src="@android:drawable/arrow_down_float"
+                                app:tint="@color/black_primary" />
+
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/fuelQuantityLayout"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            app:boxStrokeColor="#C0CA33"
+                            android:hint="Enter Quantity(in Ltr.)"
+                            app:hintTextAppearance="@style/TextAppearance.App.TextInputLayout"
+                            app:hintTextColor="@color/black">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/fuelQuantity"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:inputType="number"
+                                android:maxLength="2"
+                                android:textColor="@color/black" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginBottom="10dp"
+                            >
+
+                            <androidx.cardview.widget.CardView
+                                android:id="@+id/submitCardview"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:elevation="5dp"
+                                android:layout_centerInParent="true"
+                                app:cardCornerRadius="8dp">
+
+                                <androidx.appcompat.widget.AppCompatButton
+                                    android:id="@+id/submit"
+                                    android:layout_width="150dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_gravity="center"
+                                    android:background="@drawable/fb_bg"
+                                    android:backgroundTint="@color/orange"
+                                    android:text="Submit"
+                                    android:textColor="@color/white"></androidx.appcompat.widget.AppCompatButton>
+
+                            </androidx.cardview.widget.CardView>
+                        </RelativeLayout>
+
+
+
+
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </ScrollView>
+</layout>
